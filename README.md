@@ -1,2 +1,2 @@
 # InicioGitHub
-Primeiro respositório
+Primeiro respositorio no GitHub
